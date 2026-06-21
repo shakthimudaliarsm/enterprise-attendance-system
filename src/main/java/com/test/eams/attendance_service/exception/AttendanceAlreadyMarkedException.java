@@ -1,0 +1,8 @@
+package com.test.eams.attendance_service.exception;
+
+public class AttendanceAlreadyMarkedException extends RuntimeException{
+	public AttendanceAlreadyMarkedException(String message) {
+		// TODO Auto-generated constructor stub
+		super(message);
+	}
+}
